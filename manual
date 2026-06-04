@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipos de Redes de Computadoras</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+        }
+        h1, h2, h3 {
+            color: #0056b3;
+        }
+        audio {
+            width: 100%;
+            margin: 20px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #f4f4f4;
+        }
+        .audio-container {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 5px solid #0056b3;
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Tipos de Redes de Computadoras</h1>
+
+    <div class="audio-container">
+        <h3>Escuchar Lectura (Estilo Audiolibro)</h3>
+        <audio controls>
+            <source src="audio/audio.wav" type="audio/wav">
+            Tu navegador no soporta la reproducción de este audio.
+        </audio>
+    </div>
+
+    <hr>
+
+    <h2>1. Introducción</h2>
+    <p>Una red de cómputo es un conjunto de dispositivos electrónicos, como computadoras, servidores, impresoras y teléfonos inteligentes, interconectados mediante medios físicos o inalámbricos con el propósito de compartir recursos, información y servicios.</p>
+    <p>Las redes de cómputo son fundamentales en la infraestructura tecnológica moderna y permiten el funcionamiento de organizaciones de cualquier tamaño. El estudio de las redes permite comprender cómo se organiza la comunicación digital, desde pequeñas oficinas hasta redes globales como internet.</p>
+    
+    <p>Las redes pueden clasificarse por:</p>
+    <ul>
+        <li><strong>Alcance geográfico:</strong> LAN, MAN y WAN.</li>
+        <li><strong>Topología:</strong> Bus, estrella, anillo y malla.</li>
+    </ul>
+
+    <h2>2. Historia de las Redes de Cómputo</h2>
+    <p>La evolución de las redes comenzó junto con el desarrollo de la informática y las telecomunicaciones.</p>
+    
+    <h3>Línea del tiempo:</h3>
+    <ul>
+        <li><strong>Década de 1960:</strong> El Departamento de Defensa de Estados Unidos desarrolla ARPANET, considerada la precursora de Internet.</li>
+        <li><strong>1970:</strong> Se establece la primera conexión entre nodos de ARPANET y nace el correo electrónico.</li>
+        <li><strong>1973:</strong> Robert Metcalfe propone Ethernet, estándar dominante en redes LAN.</li>
+        <li><strong>1974:</strong> Vint Cerf y Robert Kahn presentan el protocolo TCP/IP.</li>
+        <li><strong>1983:</strong> ARPANET adopta oficialmente TCP/IP. Se considera el nacimiento del Internet moderno.</li>
+        <li><strong>1990:</strong> Tim Berners-Lee desarrolla la World Wide Web.</li>
+        <li><strong>1997:</strong> Se introduce el estándar Wi-Fi IEEE 802.11.</li>
+        <li><strong>Años 2000:</strong> Expansión de Internet de banda ancha y redes móviles (3G y 4G).</li>
+        <li><strong>Años 2010:</strong> Aparecen dispositivos IoT y redes LTE.</li>
+        <li><strong>Años 2020:</strong> Se implementan redes 5G y tecnologías de Edge Computing.</li>
+    </ul>
+
+    <h2>3. Clasificación por Alcance Geográfico</h2>
+    
+    <h3>LAN (Local Area Network)</h3>
+    <p>Una LAN conecta dispositivos en un área pequeña como oficinas, escuelas o edificios.</p>
+    <ul>
+        <li><strong>Características:</strong> Cobertura reducida, alta velocidad, bajo costo, administración sencilla.</li>
+        <li><strong>Ejemplo:</strong> La red de una escuela o una oficina.</li>
+    </ul>
+
+    <h3>MAN (Metropolitan Area Network)</h3>
+    <p>Una MAN cubre una ciudad o región metropolitana.</p>
+    <ul>
+        <li><strong>Características:</strong> Interconecta varias LAN, utiliza fibra óptica metropolitana, costos medios o altos.</li>
+        <li><strong>Ejemplo:</strong> Redes universitarias campus múltiple o redes municipales.</li>
+    </ul>
+
+    <h3>WAN (Wide Area Network)</h3>
+    <p>Una WAN conecta ciudades, países o continentes.</p>
+    <ul>
+        <li><strong>Características:</strong> Cobertura global, alta complejidad, mayor latencia, costos elevados.</li>
+        <li><strong>Ejemplo:</strong> Internet.</li>
+    </ul>
+
+    <h2>4. Clasificación por Topología</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Topología</th>
+                <th>Características / Ventajas</th>
+                <th>Desventajas</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>En Bus</strong></td>
+                <td>Todos los dispositivos se conectan a un solo canal. Bajo costo, poco cableado.</td>
+                <td>Si falla el cable principal, falla toda la red. Bajo rendimiento con muchos dispositivos.</td>
+            </tr>
+            <tr>
+                <td><strong>En Estrella</strong></td>
+                <td>Equipos conectados a un switch central. Fácil administración. Si un equipo falla, los demás siguen funcionando.</td>
+                <td>Si falla el switch central, la red deja de funcionar. Es la más utilizada actualmente.</td>
+            </tr>
+            <tr>
+                <td><strong>En Anillo</strong></td>
+                <td>Los dispositivos forman un círculo cerrado. Flujo ordenado de datos.</td>
+                <td>Un fallo puede interrumpir toda la red.</td>
+            </tr>
+            <tr>
+                <td><strong>En Malla</strong></td>
+                <td>Cada dispositivo tiene múltiples conexiones. Alta redundancia, gran tolerancia a fallos.</td>
+                <td>Alto costo, configuración compleja. Utilizada en Internet y redes críticas.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>5. Redes Inalámbricas</h2>
+    <ul>
+        <li><strong>Wi-Fi:</strong> Tecnología inalámbrica para redes locales. Usa frecuencias de 2.4, 5 y 6 GHz. Permite movilidad y es la más utilizada en hogares y oficinas.</li>
+        <li><strong>Bluetooth:</strong> Tecnología de corto alcance. Usos: audífonos, bocinas, dispositivos IoT. Consume poca energía.</li>
+        <li><strong>Redes Celulares:</strong> Permiten comunicación móvil a gran escala.
+            <ul>
+                <li><em>1G:</em> Voz analógica.</li>
+                <li><em>2G:</em> SMS.</li>
+                <li><em>3G:</em> Internet móvil.</li>
+                <li><em>4G:</em> Streaming y aplicaciones avanzadas.</li>
+                <li><em>5G:</em> Alta velocidad y baja latencia.</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h2>6. Actividades Prácticas</h2>
+    <h3>Diseño de topologías en Cisco Packet Tracer</h3>
+    <p>Se utilizan switches, routers y PCs para construir topologías en estrella, bus, anillo y malla parcial. Posteriormente se prueban conexiones usando comandos <code>ping</code>.</p>
+    
+    <h3>Configuración de una red LAN</h3>
+    <ul>
+        <li><strong>Materiales:</strong> Computadoras, switch, cables Ethernet.</li>
+        <li><strong>Procedimiento:</strong>
+            <ol>
+                <li>Conectar equipos al switch.</li>
+                <li>Configurar direcciones IP.</li>
+                <li>Verificar conectividad.</li>
+                <li>Compartir archivos.</li>
+                <li>Documentar resultados.</li>
+            </ol>
+        </li>
+    </ul>
+
+    <h2>7. Casos de Estudio</h2>
+    <ul>
+        <li><strong>Pequeña empresa (LAN):</strong> Utiliza switch, router, PCs y Wi-Fi. <em>Beneficios:</em> Bajo costo, alta velocidad local.</li>
+        <li><strong>Multinacional (WAN):</strong> Utiliza MPLS, VPN, SD-WAN y centros de datos distribuidos. <em>Beneficios:</em> Comunicación mundial, alta disponibilidad.</li>
+    </ul>
+
+    <h2>8. Conclusiones</h2>
+    <p>Las redes de cómputo son esenciales para la comunicación moderna. Las LAN, MAN y WAN permiten cubrir necesidades desde espacios pequeños hasta redes globales. Las topologías determinan el rendimiento, costo y tolerancia a fallos, mientras que las tecnologías inalámbricas han permitido la movilidad y expansión del Internet de las Cosas (IoT). Comprender estos conceptos es fundamental para diseñar, administrar y proteger infraestructuras de red modernas.</p>
+
+</body>
+</html>
